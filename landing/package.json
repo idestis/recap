@@ -9,8 +9,8 @@
     "check": "task check"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "4.3.3",
-    "tailwindcss": "4.3.3",
-    "vite": "8.3.5"
+    "@tailwindcss/vite": "4.3.5",
+    "tailwindcss": "4.3.5",
+    "vite": "8.4.0"
   }
 }
